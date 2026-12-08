@@ -1,0 +1,6 @@
+,Precision@10 (%),Recall@10 (%),NDCG@10
+Common Neighbors,7.9397,55.5695,0.4516
+Jaccard,4.3719,30.4439,0.2312
+Adamic-Adar,8.4925,58.9615,0.478
+"PPR (α = 0,1)",8.8945,62.1859,0.5441
+PPR (α chọn bằng validation),9.0955,62.2278,0.5333

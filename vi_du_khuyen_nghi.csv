@@ -1,0 +1,21 @@
+Phương pháp,Hạng,Ứng viên,Số bạn chung,Điểm,Là bạn bị ẩn?
+Adamic-Adar,1,2313,16,5.033498461789683,Đúng
+Adamic-Adar,2,2448,13,3.686779717851458,Đúng
+Adamic-Adar,3,2231,12,3.433607802211764,Đúng
+Adamic-Adar,4,2107,10,3.3661335167898296,
+Adamic-Adar,5,1975,11,3.1503313526697068,
+Adamic-Adar,6,2628,10,2.955166304716048,Đúng
+Adamic-Adar,7,2411,10,2.827033545249235,
+Adamic-Adar,8,2049,9,2.716485125020537,Đúng
+Adamic-Adar,9,2540,9,2.5527544245353275,Đúng
+Adamic-Adar,10,2228,8,2.432827097926724,Đúng
+PPR (α chọn bằng validation),1,2313,16,0.0023405490275155475,Đúng
+PPR (α chọn bằng validation),2,2107,10,0.001674831527703712,
+PPR (α chọn bằng validation),3,2231,12,0.0013216358050023526,Đúng
+PPR (α chọn bằng validation),4,2448,13,0.0013191955193598798,Đúng
+PPR (α chọn bằng validation),5,1975,11,0.001223421521740586,
+PPR (α chọn bằng validation),6,2049,9,0.0011480542575324777,Đúng
+PPR (α chọn bằng validation),7,2628,10,0.0011296030185892114,Đúng
+PPR (α chọn bằng validation),8,2228,8,0.001098191800554969,Đúng
+PPR (α chọn bằng validation),9,2412,7,0.0010592866895320866,
+PPR (α chọn bằng validation),10,2411,10,0.0010565290873835763,

@@ -1,0 +1,6 @@
+Cách tính,Số vòng lặp,Thời gian (giây)
+"PPR lặp luỹ thừa, 1 người dùng, α = 0,1",167.0,0.0588
+"PPR lặp luỹ thừa, 1 người dùng, α = 0,7",16.0,0.0088
+"PPR giải trực tiếp (6), mọi người dùng, α = 0,1",,2.993
+"PPR giải trực tiếp (6), mọi người dùng, α = 0,7",,3.1387
+"CN + Jaccard + Adamic-Adar, mọi cặp người dùng",,0.6047
